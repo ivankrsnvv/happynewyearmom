@@ -61,7 +61,7 @@ function frame(now){
  g.fillStyle='#fff';
  for(const f of snow){g.globalAlpha=.3+f.s*.2;g.beginPath();g.arc(f.x*W+Math.sin(t+f.p)*14,((f.y+t*f.v)%1)*H,f.s,0,7);g.fill()}
  g.textBaseline='alphabetic';
- const title='С Новым годом, мамочка!';
+ const title='С Новым годом!';
  text(title.slice(0,t*10|0),Math.max(56,H*.11),'italic 30px Georgia,serif',1);
  const a=ease((t-4.2)/1.5);
  text('Пусть 2027 год принесёт тебе',H*.88,'18px Georgia,serif',a);
